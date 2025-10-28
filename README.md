@@ -34,15 +34,26 @@ The app automatically detects and supports migration of:
 
 ## 🚀 Getting Started
 
-### Prerequisites
+### 📦 Download (Recommended)
+
+**Latest Release**: [ReDisk v1.0.0](https://github.com/yovenny/ReDisk/releases/latest)
+
+1. **Download** `ReDisk-v1.0.0-macOS.zip` (49 MB)
+2. **Extract** the zip file
+3. **Move** `ReDisk.app` to Applications folder
+4. **Launch** ReDisk from Applications or Spotlight
+
+### 🔧 Build from Source
+
+#### Prerequisites
 
 - **macOS 13.0 or later**
 - **Flutter 3.0 or later**
-- **Xcode** (完整安装) - [安装指南](SETUP_XCODE.md)
+- **Xcode** (完整安装) - [安装指南](docs/developer/SETUP_XCODE.md)
 - **CocoaPods** (推荐)
 - **External disk or separate volume** (for migration target)
 
-### Installation
+#### Installation
 
 1. Clone the repository:
 ```bash
@@ -60,7 +71,7 @@ flutter pub get
 flutter run -d macos
 ```
 
-### Building for Release
+#### Building for Release
 
 ```bash
 flutter build macos --release
@@ -134,6 +145,26 @@ lib/
     ├── selected_directories_panel.dart
     └── progress_dialog.dart
 ```
+
+## 📚 Documentation
+
+**[📖 Documentation Index](docs/README.md)** - Complete documentation overview
+
+### 👥 User Documentation
+- [Quick Start Guide](docs/user/QUICK_START.md) - Get up and running quickly
+- [Usage Guide](docs/user/USAGE_GUIDE.md) - Detailed usage instructions
+- [Troubleshooting](docs/user/TROUBLESHOOTING.md) - Common issues and solutions
+
+### 👨‍💻 Developer Documentation
+- [Project Checklist](docs/developer/PROJECT_CHECKLIST.md) - Development checklist
+- [Current Status](docs/developer/CURRENT_STATUS.md) - Project status and progress
+- [New Features](docs/developer/NEW_FEATURES.md) - Recently implemented features
+- [Release Checklist](docs/developer/RELEASE_CHECKLIST.md) - Release process checklist
+- [Run Commands](docs/developer/RUN_COMMANDS.md) - Development commands reference
+
+### 📦 Release Documentation
+- [Release Notes](docs/releases/RELEASE_NOTES.md) - Detailed release information
+- [Package Info](docs/releases/PACKAGE_INFO.md) - Technical package details
 
 ## 🤝 Contributing
 
